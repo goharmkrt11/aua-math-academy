@@ -1,0 +1,4 @@
+# Curriculum — provisional
+Functions: notation; domain/range; linear; quadratic; polynomial; rational; radical; absolute value; exponential; logarithmic; trigonometric; piecewise; graphs; transformations; composition; iteration; inverse; injective/surjective/bijective; parity/periodicity; monotonicity/boundedness; extrema; functional equations; parameters; zeros/intersections; asymptotes; integer coordinates; multivariable introduction; applied/mixed.
+Next: limits/continuity; derivatives; integrals; sequences/series; multivariable calculus; matrices/determinants; linear systems; optimization; combinatorics/probability; random variables; statistics; mocks. General math: arithmetic, algebra, geometry, data analysis, percentages, recurrence and Vieta.
+Official sample mapping pending. Functions audit in progress; Limits blocked pending approval.
